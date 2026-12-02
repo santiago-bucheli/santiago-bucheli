@@ -8,6 +8,15 @@ Profesional con **perfil híbrido entre Negocio y Tecnología** y más de 2 año
 
 ---
 
+### 🚀 Proyectos Destacados / Featured Projects
+
+| Proyecto / Project | Descripción (ES / EN) | Stack |
+| :--- | :--- | :--- |
+| **[🫀 Samsung Health AI](https://github.com/santiago-bucheli/samsung-health-ai)** | **🇪🇸** Dashboard biométrico y copiloto autónomo de IA con datos de Samsung Health, RAG científico (`pgvector`), LangGraph y MCP.<br>**🇬🇧** Biometric analytics dashboard and autonomous AI copilot merging wearable telemetry with scientific RAG (`pgvector`), LangGraph, and MCP. | `Python` `Streamlit` `LangGraph` `PostgreSQL` |
+| **[📍 Melbourne Retail Site Selection](https://github.com/santiago-bucheli/melbourne-retail-site-selection)** | **🇪🇸** Modelo de Machine Learning no supervisado (PCA, K-Means++, DBSCAN) y análisis geoespacial para ubicar locales comerciales óptimos en Melbourne.<br>**🇬🇧** Unsupervised ML (PCA, K-Means++, DBSCAN) and geospatial analysis to identify optimal retail locations across Melbourne. | `Python` `Scikit-Learn` `Folium` `Pandas` |
+
+---
+
 ### 🛠️ Tech Stack & Herramientas
 
 `$ ls ~/stack`  
@@ -18,5 +27,11 @@ Profesional con **perfil híbrido entre Negocio y Tecnología** y más de 2 año
 ---
 
 ### 📫 Contacto
-* 🔗 **LinkedIn:** [Erik Santiago Enríquez Bucheli](https://www.linkedin.com/in/erik-santiago-enriquez-bucheli-8981a51a6/)
-* 📧 **Email:** [santiagobuchli@gmail.com](mailto:santiagobuchli@gmail.com)
+- 🔗 **LinkedIn:** [Erik Santiago Enríquez Bucheli](https://www.linkedin.com/in/erik-santiago-enriquez-bucheli-8981a51a6/)
+- 📧 **Email:** [santiagobuchli@gmail.com](mailto:santiagobuchli@gmail.com)
+
+---
+
+<p align="center">
+  <b>👇 Explora el código y los repositorios fijados aquí abajo / Explore the pinned repositories below 👇</b>
+</p>
