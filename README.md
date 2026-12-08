@@ -6,6 +6,8 @@
 ### Sobre mí
 Profesional con **perfil híbrido entre Negocio y Tecnología** y más de 2 años de experiencia transformando datos operativos, logísticos y comerciales en decisiones estratégicas. Combino visión financiera y de operaciones (ERP, E-Commerce, Supply Chain) con modelado estadístico, Business Intelligence y Machine Learning en Python.
 
+[▶️ **CLICK AQUÍ PARA VER LA PÁGINA WEB PERSONAL**](https://promoshield-ai-599438700631.us-east1.run.app/hub?lang=es)
+
 ---
 
 ### 🚀 Proyectos Destacados / Featured Projects
